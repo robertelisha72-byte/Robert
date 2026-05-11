@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - ROBERTECH</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="Tuku">
+    <div class="loader"><div class="loader-circle"></div></div>
+    <nav class="Bariki">
+        <div class="Amu">
+            <div class="logo">ROBERTECH</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Connexion</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <section class="Sifa" style="padding-top:150px">
+        <div class="Amu">
+            <div class="Ahadi fade-in">
+                <h2>Nos Réalisations</h2>
+                <div class="Mubuya" style="justify-content:center;margin-top:20px">
+                    <button class="Amba" onclick="filterPortfolio('all')">Tout</button>
+                    <button class="Amba" onclick="filterPortfolio('web')">Web</button>
+                    <button class="Amba" onclick="filterPortfolio('app')">Apps</button>
+                    <button class="Amba" onclick="filterPortfolio('reseau')">Réseau</button>
+                </div>
+            </div>
+            <div class="grid">
+                <div class="Kate portfolio-item fade-in" data-cat="web">
+                    <img src="https://placehold.co/400x300/00d4ff/0a0a0f?text=Site+E-commerce" alt="Projet">
+                    <h3>Boutique Mode Bukavu</h3>
+                    <p>E-commerce complet avec paiement mobile</p>
+                </div>
+                <div class="Kate portfolio-item fade-in" data-cat="app">
+                    <img src="https://placehold.co/400x300/0099cc/fff?text=App+Mobile" alt="Projet">
+                    <h3>App Livraison</h3>
+                    <p>Application Android pour livraison locale</p>
+                </div>
+                <div class="Kate portfolio-item fade-in" data-cat="reseau">
+                    <img src="https://placehold.co/400x300/1a1a2e/fff?text=Reseau+Entreprise" alt="Projet">
+                    <h3>Réseau ONG</h3>
+                    <p>Installation complète 50 postes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="Amu"><div class="footer-bottom"><p>&copy; 2026 ROBERTECH. +243 970779971</p></div></div>
+    </footer>
+    <a href="https://wa.me/243970779971" class="whatsapp-float"><i class="fab fa-whatsapp"></i></a>
+    <script src="script.js"></script>
+</body>
+</html>
